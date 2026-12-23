@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Taha Abdullah, full-stack software engineer" src="./banner.svg" />
+<img width="100%" alt="Taha Abdullah, full-stack software engineer" src="./header.svg" />
 
 <a href="https://www.linkedin.com/in/taha-cheema-414422231"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-B3121F?style=for-the-badge" /></a>
 <a href="mailto:tahacheema29@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-7C0B18?style=for-the-badge&logo=gmail&logoColor=FF5A40" /></a>
@@ -8,7 +8,7 @@
 
 </div>
 
-## ⚔️ About me · 自己紹介
+## ⚔️ About me
 
 **I take apps from the first screen to production.**
 
@@ -18,21 +18,21 @@
 - CS graduate, **FAST-NU Lahore**
 - Reach me on [LinkedIn](https://www.linkedin.com/in/taha-cheema-414422231) or by [email](mailto:tahacheema29@gmail.com)
 
-## 🔥 What I've worked on · 仕事
+## 🔥 What I've worked on
 
-| | |
-| --- | --- |
-| **Fantasy sports** | Multi-language, multi-currency games for international operators |
-| **Dental clinic platform** | Patient, dentist and admin portals with bookings and Stripe payments |
-| **Telemedicine** | Private GP video consultations and pharmacy stations |
-| **Learning app** | Mobile audio-video lessons, quizzes and progress tracking |
-| **VPN dashboard** | Web dashboard connected to a browser extension |
-| **Banking app** | Android authentication and onboarding in Kotlin |
-| **Taxi booking** | Pre-arranged rides and airport transfers with fixed pricing |
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| **Fantasy sports** | Multi-language, multi-currency games for international operators | `React` `Node.js` `PostgreSQL` `Redis` `Azure` |
+| **Dental clinic platform** | Patient, dentist and admin portals with bookings and Stripe payments | `Next.js` `Stripe` `AWS` |
+| **Telemedicine** | Private GP video consultations and pharmacy stations | `Twilio` `SendGrid` |
+| **Learning app** | Mobile audio-video lessons, quizzes and progress tracking | `Mobile` |
+| **VPN dashboard** | Web dashboard connected to a browser extension | `Web` `Browser extension` |
+| **Banking app** | Android authentication and onboarding in Kotlin | `Kotlin` `XML` |
+| **Taxi booking** | Pre-arranged rides and airport transfers with fixed pricing | `Booking service` |
 
 <sub>Built with teams at Verdant Soft and Digitify. The code is private.</sub>
 
-## 🗡️ Tech stack · 技術
+## 🗡️ Tech stack
 
 **Languages**
 
@@ -59,7 +59,7 @@
 
 ![Playwright](https://img.shields.io/badge/Playwright-1A0A10?style=flat-square)
 
-## 🩸 Featured project · 作品
+## 🩸 Featured project
 
 ### SEOLens
 
