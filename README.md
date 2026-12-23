@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Taha Abdullah, full-stack software engineer" src="./header.svg" />
+<img width="100%" alt="Taha Abdullah, full-stack software engineer" src="./banner.svg" />
 
 <a href="https://www.linkedin.com/in/taha-cheema-414422231"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-B3121F?style=for-the-badge" /></a>
 <a href="mailto:tahacheema29@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-7C0B18?style=for-the-badge&logo=gmail&logoColor=FF5A40" /></a>
